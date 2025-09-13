@@ -1,10 +1,10 @@
 :root {
-    --color-primary: #4B69FD;
-    --color-secondary: #FFF9EB;
-    --color-tertiary: #C4C4C4;
-    --color-button: #fe652b;
+    --color-primary: #84994F;
+    --color-secondary: #FFE797;
+    --color-tertiary:#B45253;
+    --color-button:  #FCB53B ;
     --color-button-hover: #e55720;
-    --color-text: #444444;
+    --color-text: #000000;
     --color-white: #FFFFFF;
 }
 
@@ -35,6 +35,7 @@ body {
     flex: 40%;
     display: flex;
     justify-content: center;
+    flex-direction: column;
     align-items: center;
     padding: 40px 0 0;
 }
@@ -90,6 +91,7 @@ body {
 .button-container {
     width: 300px;
     justify-content: center;
+    margin-bottom: 15px;
 }
 
 /* Estilos de entrada de texto */
@@ -117,12 +119,12 @@ button {
 
 .button-add {
     background-color: var(--color-tertiary);
-    color: var(--color-text);
+    color: var( --color-white);
     border-radius: 0 25px 25px 0;
 }
 
 .button-add:hover {
-    background-color: #a1a1a1;
+    background-color:#FCB53B;
 }
 
 /* Listas */
@@ -151,12 +153,36 @@ ul {
     color: var(--color-white);
     background-color: var(--color-button);
     font-size: 16px;
+
+}
+
+.button-reset{
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+    width: 250px;             
+    padding: 10px 40px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    color: var(--color-white);
+    
 }
 
 .button-draw img {
     margin-right: 40px;
 }
+.button-reset img{
+    margin-right: 40px;
+}
 
 .button-draw:hover {
     background-color: var(--color-button-hover);
+}
+
+.footer {
+    color: white;
+    font-family: "Merriweather", serif;
+    text-align: center; /* centraliza o texto */
+    padding: 5px;
 }
